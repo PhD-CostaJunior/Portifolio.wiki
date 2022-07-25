@@ -1,9 +1,11 @@
+**Types of clinical data**
+
+
+**Direct data** comprises clinical data, amazed in the patient's **electronic medical record**. For example, laboratory exam results, imaging exams, medical history, clinical reports, diagnoses, medications, pressure values, weight, and heart rate. This data set is constantly fed into each patient visit to the health care facility. In addition to the data available in the medical record, **wearables** provide direct health data in quantities never before imagined. For example, some wearables constantly monitor the patient's electrocardiogram (EKG), stress level, glucose rate, or temperature. These sources can provide such a large amount of data, that dealing with this volume of information in almost real-time is new for doctors.
+
+
+
 **Below you find my work with clinical data.**
-
-
-*Direct data* comprises clinical data, amazed in the patient's electronic medical record. For example, laboratory exam results, imaging exams, medical history, clinical reports, diagnoses, medications, pressure values, weight, and heart rate. This data set is constantly fed into each patient visit to the health care facility.
-
- 
 
 I worked with laboratories and diagnostic exams data. <!--imagens, anamnese, valores de pressão, peso, frequência cardíaca, relatos clínicos, medicações e diagnósticos.-->
 
