@@ -1,3 +1,1 @@
-# * Clinical data management> 
-
-Teste
+# * Clinical data management
